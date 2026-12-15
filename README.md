@@ -55,6 +55,15 @@ Here's a simple comparison to help you decide:
 
 ## Changelog
 
+### 2026 / 12 / 15
+
+- AB drive mounts
+  - Tweak the cutout a bit. Hopefully belt routing would be easier.
+- X carriage
+  - Default to inductive probe style mount.
+  - Add dedicated klickyNG probe adapter.
+- Update the CAD file.
+
 ### 2026 / 11 / 17
 
 - Fix various clearance and alignment issues (Thanks to @Jacky on Discord!)
@@ -62,7 +71,7 @@ Here's a simple comparison to help you decide:
   - AB drive mounts: belt path clearance
   - X carriage: belt misalignment issue
   - XY joints: slightly more clearance for belts
-- **CAD is not updated, use the STLs**
+- ~~**CAD is not updated, use the STLs**~~
 
 ### 2026 / 09 / 01
 
